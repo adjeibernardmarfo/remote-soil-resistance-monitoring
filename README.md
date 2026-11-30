@@ -5,7 +5,7 @@ The Remote Soil Resistance Monitoring and Alerting System is an experimental 'mi
 
 ## Authors
 
-- Bernard Marfo Adjei : [@bengentle10](https://www.github.com/bengentle10)
+- Bernard Marfo Adjei : [@adjeibernardmarfo](https://www.github.com/adjeibernardmarfo)
 - Lemuel Siaw-Buabeng <-- Collaborator : 
 
 ## Things used in this project
